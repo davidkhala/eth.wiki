@@ -14,4 +14,3 @@ aka. go-ethereum
 # [Teku](https://docs.teku.consensys.net/en/latest/)
 # [Lighthouse](https://lighthouse-book.sigmaprime.io/)
 
-# GoQuorum
