@@ -14,4 +14,10 @@ Metamask can connect to IPFS via gateway
  - ENS + IPFS: If the code links to IPFS, you can see the content associated with it (usually a website).
 - linea mainnet
 - IPFS
+## Security
+
+
+### Fraud detection providers
+- Blockaid
+- OpenSea
 
