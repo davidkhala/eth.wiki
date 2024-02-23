@@ -16,8 +16,8 @@ Metamask can connect to IPFS via gateway
 - IPFS
 ## Security
 
-
 ### Fraud detection providers
 - Blockaid
 - OpenSea
-
+# Argent X
+# Braavos
