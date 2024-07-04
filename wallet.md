@@ -20,6 +20,6 @@ Metamask can connect to IPFS via gateway
 - Blockaid
 - OpenSea
 
-# [Rainbow](https://rainbow.me/)
+
 
 
