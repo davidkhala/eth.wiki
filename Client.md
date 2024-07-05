@@ -21,7 +21,7 @@ aka. go-ethereum
 # [consensus clients (CL)](https://ethereum.org/zh/developers/docs/nodes-and-clients/#consensus-clients)
 - responsible for providing consensus or agreement between nodes
 - “以太坊 2”客户端，信标节点
-- 名为“验证者”的第三种软件，它们可被添加到共识客户端中，使节点能参与保护网络安全。
+- 可以添加“验证者”软件，使节点能参与保护网络安全。
 
 ## [Teku](https://docs.teku.consensys.net/en/latest/)
 ## [Lighthouse](https://lighthouse-book.sigmaprime.io/)
