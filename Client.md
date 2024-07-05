@@ -1,9 +1,10 @@
 https://blog.web3labs.com/a-comparison-of-ethereum-clients
 
 # Type
-execution clients
+在[合并](https://ethereum.org/zh/roadmap/merge/)之后，运行以太坊节点需要两种客户端，即执行层客户端(EL)和共识层 (CL) 客户端。
+execution clients (EL)
 - Responsible for executing smart contracts and transactions on the network
-consensus clients
+consensus clients (CL)
 - responsible for providing consensus or agreement between nodes
 
 # [Geth](https://geth.ethereum.org/)
